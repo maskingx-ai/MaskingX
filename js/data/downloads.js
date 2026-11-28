@@ -27,6 +27,15 @@ export const downloads = {
     ],
     plugins: [
         {
+            id: "app-shell",
+            name: "App Shell",
+            description: {
+                zh: "提供应用外壳和界面更新。",
+                en: "Provides the application shell and interface update.",
+            },
+            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.1/app-shell-1.3.1-b65.mxpack",
+        },
+        {
             id: "masking-core",
             name: "Masking Core",
             description: {

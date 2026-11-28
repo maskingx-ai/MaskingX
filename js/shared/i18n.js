@@ -1,4 +1,5 @@
 const PLUGIN_LABELS = {
+    "app-shell": { zh: "应用外壳包", en: "App shell package" },
     "masking-core": { zh: "脱敏引擎包", en: "Masking engine pack" },
     "mineru-core": { zh: "OCR 核心包", en: "OCR core package" },
     "mineru-models": { zh: "OCR 模型包", en: "OCR model package" },
