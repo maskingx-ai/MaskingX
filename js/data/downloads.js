@@ -7,7 +7,7 @@ export const downloads = {
                 zh: "只包含基础程序包，可以进行 xlsx/docx 文件的脱敏和还原。不支持 PDF/图片和语义级脱敏。",
                 en: "Includes only the base application package. It supports masking and restoration for xlsx/docx files. It does not support PDFs, images, or semantic-level masking.",
             },
-            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.0/MaskingX-Lite-1.3.0-b63.zip",
+            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.1/MaskingX-Lite-1.3.1-b66.zip",
             plugins: [{ id: "masking-core" }],
         },
         {
@@ -17,7 +17,7 @@ export const downloads = {
                 zh: "包含 OCR 核心包和 OCR 模型包，可以进行 xlsx/docx、PDF/图片文件的脱敏和还原。不支持语义级脱敏。",
                 en: "Includes OCR Core and OCR Model. It supports masking and restoration for xlsx/docx files as well as PDFs and images. It does not support semantic-level masking.",
             },
-            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.0/MaskingX-OCR-1.3.0-b64.zip",
+            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.1/MaskingX-OCR-1.3.1-b67.zip",
             plugins: [
                 { id: "masking-core" },
                 { id: "mineru-core" },
