@@ -7,7 +7,7 @@ export const downloads = {
                 zh: "只包含基础程序包，可以进行 xlsx/docx 文件的脱敏和还原。不支持 PDF/图片和语义级脱敏。",
                 en: "Includes only the base application package. It supports masking and restoration for xlsx/docx files. It does not support PDFs, images, or semantic-level masking.",
             },
-            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.1/MaskingX-Lite-1.3.1-b66.zip",
+            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.2/MaskingX-Lite-1.3.2-b69.zip",
             plugins: [{ id: "masking-core" }],
         },
         {
@@ -17,7 +17,7 @@ export const downloads = {
                 zh: "包含 OCR 核心包和 OCR 模型包，可以进行 xlsx/docx、PDF/图片文件的脱敏和还原。不支持语义级脱敏。",
                 en: "Includes OCR Core and OCR Model. It supports masking and restoration for xlsx/docx files as well as PDFs and images. It does not support semantic-level masking.",
             },
-            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.1/MaskingX-OCR-1.3.1-b67.zip",
+            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.2/MaskingX-OCR-1.3.2-b70.zip",
             plugins: [
                 { id: "masking-core" },
                 { id: "mineru-core" },
@@ -33,7 +33,7 @@ export const downloads = {
                 zh: "提供应用外壳和界面更新。",
                 en: "Provides the application shell and interface update.",
             },
-            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.1/app-shell-1.3.1-b65.mxpack",
+            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.2/app-shell-1.3.2-b68.mxpack",
         },
         {
             id: "masking-core",
@@ -42,7 +42,7 @@ export const downloads = {
                 zh: "提供文档脱敏和还原的核心能力。",
                 en: "Provides the core capabilities for document masking and restoration.",
             },
-            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.0/masking-core-1.2.0-b52.mxpack",
+            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.2/masking-core-1.2.1-b53.mxpack",
         },
         {
             id: "mineru-core",
