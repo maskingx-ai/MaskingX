@@ -124,6 +124,12 @@
     font-size: 13px;
 }
 
+.download-published {
+    margin: 3px 0 0;
+    color: var(--muted);
+    font-size: 12px;
+}
+
 .download-description-block {
     min-width: 0;
     padding-right: 56px;

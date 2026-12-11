@@ -8,6 +8,7 @@ export const downloads = {
                 en: "Includes only the base application package. It supports masking and restoration for xlsx/docx files. It does not support PDFs, images, or semantic-level masking.",
             },
             url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.3/MaskingX-Lite-1.3.3-b72.zip",
+            publishedAt: "2026-12-11T02:40:54Z",
             plugins: [{ id: "masking-core" }],
         },
         {
@@ -18,6 +19,7 @@ export const downloads = {
                 en: "Includes OCR Core and OCR Model. It supports masking and restoration for xlsx/docx files as well as PDFs and images. It does not support semantic-level masking.",
             },
             url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.3/MaskingX-OCR-1.3.3-b73.zip",
+            publishedAt: "2026-12-11T02:40:54Z",
             plugins: [
                 { id: "masking-core" },
                 { id: "mineru-core" },
@@ -34,6 +36,7 @@ export const downloads = {
                 en: "Provides the application shell and interface update.",
             },
             url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.3/app-shell-1.3.3-b71.mxpack",
+            publishedAt: "2026-12-11T02:40:54Z",
         },
         {
             id: "masking-core",
@@ -43,6 +46,7 @@ export const downloads = {
                 en: "Provides the core capabilities for document masking and restoration.",
             },
             url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.3/masking-core-1.2.2-b54.mxpack",
+            publishedAt: "2026-12-11T02:40:54Z",
         },
         {
             id: "mineru-core",
@@ -52,6 +56,7 @@ export const downloads = {
                 en: "Provides PDF/image parsing and OCR recognition capabilities.",
             },
             url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.0/mineru-core-4.0.11-b44.mxpack",
+            publishedAt: "2026-11-12T10:17:34Z",
         },
         {
             id: "mineru-models",
@@ -61,6 +66,7 @@ export const downloads = {
                 en: "Provides the local models required for OCR recognition.",
             },
             url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.0/mineru-models-4.0.11-b54.mxpack",
+            publishedAt: "2026-11-12T10:17:34Z",
         },
     ],
     channels: {

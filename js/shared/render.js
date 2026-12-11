@@ -17,6 +17,19 @@ function descriptionFor(value, locale) {
     return value[locale] || "";
 }
 
+function formatDate(value) {
+    const date = new Date(value);
+    if (Number.isNaN(date.getTime())) {
+        throw new Error(`invalid publishedAt: ${value}`);
+    }
+    return new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Shanghai",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+    }).format(date);
+}
+
 function createElement(tag, className, text) {
     const element = document.createElement(tag);
     if (className) {
@@ -64,6 +77,7 @@ function appRows(downloads, channel, locale, pluginLabel, appShellLabel, pluginB
             key: app.id,
             name: app.name,
             version: displayVersion(appVersion),
+            publishedAt: app.publishedAt,
             description: descriptionFor(app.description, locale),
             url: channel ? channel.url : app.url,
             kind: "app",
@@ -95,6 +109,7 @@ function pluginRows(downloads, channel, locale, pluginLabel) {
         key: plugin.id,
         name: pluginLabel(plugin.id, plugin.name, locale),
         version: displayVersion(versionFromUrl(plugin.url)),
+        publishedAt: plugin.publishedAt,
         description: descriptionFor(plugin.description, locale),
         url: channel ? channel.url : plugin.url,
         kind: "plugin",
@@ -123,6 +138,9 @@ function renderRow(row, messages, version) {
     title.appendChild(createElement("span", "download-name", row.name));
     title.appendChild(createElement("span", "download-version", row.version));
     text.appendChild(title);
+    text.appendChild(
+        createElement("p", "download-published", `${messages.published}: ${formatDate(row.publishedAt)}`),
+    );
     main.appendChild(text);
     left.appendChild(main);
 
