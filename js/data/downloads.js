@@ -7,8 +7,8 @@ export const downloads = {
                 zh: "只包含基础程序包，可以进行 xlsx/docx 文件的脱敏和还原。不支持 PDF/图片和语义级脱敏。",
                 en: "Includes only the base application package. It supports masking and restoration for xlsx/docx files. It does not support PDFs, images, or semantic-level masking.",
             },
-            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.3/MaskingX-Lite-1.3.3-b72.zip",
-            publishedAt: "2026-12-11T02:40:54Z",
+            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.4/MaskingX-Lite-1.3.4-b75.zip",
+            publishedAt: "2026-12-14T01:40:07Z",
             plugins: [{ id: "masking-core" }],
         },
         {
@@ -18,8 +18,8 @@ export const downloads = {
                 zh: "包含 OCR 核心包和 OCR 模型包，可以进行 xlsx/docx、PDF/图片文件的脱敏和还原。不支持语义级脱敏。",
                 en: "Includes OCR Core and OCR Model. It supports masking and restoration for xlsx/docx files as well as PDFs and images. It does not support semantic-level masking.",
             },
-            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.3/MaskingX-OCR-1.3.3-b73.zip",
-            publishedAt: "2026-12-11T02:40:54Z",
+            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.4/MaskingX-OCR-1.3.4-b76.zip",
+            publishedAt: "2026-12-14T01:40:07Z",
             plugins: [
                 { id: "masking-core" },
                 { id: "mineru-core" },
@@ -35,8 +35,8 @@ export const downloads = {
                 zh: "提供应用外壳和界面更新。",
                 en: "Provides the application shell and interface update.",
             },
-            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.3/app-shell-1.3.3-b71.mxpack",
-            publishedAt: "2026-12-11T02:40:54Z",
+            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.4/app-shell-1.3.4-b74.mxpack",
+            publishedAt: "2026-12-14T01:40:07Z",
         },
         {
             id: "masking-core",
@@ -45,8 +45,8 @@ export const downloads = {
                 zh: "提供文档脱敏和还原的核心能力。",
                 en: "Provides the core capabilities for document masking and restoration.",
             },
-            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.3/masking-core-1.2.2-b54.mxpack",
-            publishedAt: "2026-12-11T02:40:54Z",
+            url: "https://github.com/maskingx-ai/MaskingX/releases/download/1.3.4/masking-core-1.2.2-b54.mxpack",
+            publishedAt: "2026-12-14T01:40:07Z",
         },
         {
             id: "mineru-core",
